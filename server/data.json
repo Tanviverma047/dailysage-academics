@@ -1,0 +1,70 @@
+{
+  "attendance": [
+    {
+      "studentId": "STU001",
+      "totalClasses": 120,
+      "attended": 82,
+      "subjects": [
+        { "name": "Advanced Mathematics", "attended": 24, "total": 30 },
+        { "name": "Data Structures", "attended": 28, "total": 30 },
+        { "name": "Operating Systems", "attended": 18, "total": 30 },
+        { "name": "Cloud Computing", "attended": 12, "total": 30 }
+      ]
+    }
+  ],
+  "lectures": [
+    {
+      "id": 1,
+      "subject": "Data Structures",
+      "faculty": "Dr. Sharma",
+      "time": "10:00 AM - 11:30 AM",
+      "day": "Monday",
+      "status": "Completed"
+    },
+    {
+      "id": 2,
+      "subject": "Operating Systems",
+      "faculty": "Prof. Miller",
+      "time": "12:00 PM - 01:30 PM",
+      "day": "Monday",
+      "status": "Pending"
+    },
+    {
+      "id": 3,
+      "subject": "Cloud Computing",
+      "faculty": "Dr. Gupta",
+      "time": "02:00 PM - 03:30 PM",
+      "day": "Monday",
+      "status": "Pending"
+    }
+  ],
+  "examApplications": [
+    {
+      "studentId": "STU001",
+      "subjects": ["Advanced Mathematics", "Data Structures"],
+      "fee": 1500,
+      "status": "Approved",
+      "date": "2024-04-20"
+    }
+  ],
+  "papers": [
+    {
+      "id": 1,
+      "subject": "Data Structures",
+      "year": 2023,
+      "url": "#"
+    },
+    {
+      "id": 2,
+      "subject": "Advanced Mathematics",
+      "year": 2022,
+      "url": "#"
+    },
+    {
+      "id": 3,
+      "subject": "Operating Systems",
+      "year": 2023,
+      "url": "#"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "daily-sage-portal",
+  "version": "1.0.0",
+  "description": "Premium College Portal",
+  "scripts": {
+    "client-install": "cd client && npm install",
+    "server-install": "cd server && npm install",
+    "install-all": "npm run client-install && npm run server-install",
+    "client": "cd client && npm run dev",
+    "server": "cd server && node server.js",
+    "dev": "npm run server & npm run client"
+  }
+}
